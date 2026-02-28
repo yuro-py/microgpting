@@ -1,4 +1,4 @@
-# CHAPTER 1 : SETUP(IMPORTING AND DATASET)
+# CHAPTER 1 : DATASET & TOKENIZER
 import math
 import os
 import random
@@ -14,10 +14,9 @@ docs = [line.strip() for line in open('input.txt') if line.strip()]
 random.shuffle(docs)
 print(f"num docs : {len(docs)}")
 
-# CHAPTER 2 : TOKENIZER(STRING -> NUMBERS)
 uchars = sorted(set(''.join(docs)))
 BOS = len(uchars) # special "beginning of sequence" token
 vocab_size = BOS + 1
 print(f"vocab size = {vocab_size}")
 
-# CHAPTER 3 : AUTOGRAD -> HEART OF DEEP LEARNING
+# CHAPTER 2 : AUTOGRAD ENGINE
